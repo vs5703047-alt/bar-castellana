@@ -1,0 +1,12 @@
+# robots.txt – Bar La Castellana
+# https://www.barlacastellana.es/
+
+User-agent: *
+Allow: /
+
+# Bloquear archivos internos
+Disallow: /.claude/
+Disallow: /node_modules/
+
+# Sitemap
+Sitemap: https://www.barlacastellana.es/sitemap.xml
